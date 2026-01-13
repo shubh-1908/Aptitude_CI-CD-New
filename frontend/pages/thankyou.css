@@ -1,0 +1,40 @@
+.thank-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  text-align: center;
+  background: #f7faff;
+  padding: 20px;
+}
+
+.thank-title {
+  font-size: 38px;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #0d6efd;
+}
+
+.thank-msg {
+  font-size: 18px;
+  margin-top: 8px;
+  color: #555;
+}
+
+.thank-btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thank-btn:hover {
+  background: #004fc6;
+  transform: scale(1.05);
+}

@@ -1,0 +1,300 @@
+/* Page container */
+.students-page {
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+/* Titles */
+.page-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.page-subtitle {
+  margin-top: -5px;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Search + Filter Box */
+.search-filter-box {
+  margin-top: 20px;
+  background: #f9fafc;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-input {
+  width: 70%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #5b5bff;
+}
+
+.filter-dropdown {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  margin-top: 25px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table thead {
+  background: #f4f6f8;
+}
+
+.students-table th {
+  padding: 14px;
+  text-align: left;
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.students-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Hover effect */
+.students-table tbody tr:hover {
+  background: #fafafa;
+}
+
+/* Score Bar */
+.score-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.score-bar {
+  width: 120px;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.4s ease-in-out;
+}
+
+.score-fill.green {
+  background: #27c461;
+}
+
+.score-fill.red {
+  background: #ff4d4d;
+}
+
+/* Pass/Fail Pills */
+.status-pill {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.status-pill.pass {
+  background: #22c55e;
+}
+
+.status-pill.fail {
+  background: #ef4444;
+}
+
+/* Download Button */
+.download-btn {
+  padding: 8px 16px;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.download-btn:hover {
+  background: #e5e7eb;
+}
+.delete-btn {
+  padding: 8px 14px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+
+/* ================================================= */
+/* ============ STUDENTS PAGE MEDIA QUERY =========== */
+/* ================================================= */
+
+/* ---------- TABLET (≤1024px) ---------- */
+@media (max-width: 1024px) {
+
+  .students-page {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+
+  .search-filter-box {
+    gap: 12px;
+  }
+
+  .search-input {
+    width: 65%;
+  }
+
+  /* Table responsiveness */
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .students-table {
+    min-width: 900px;
+  }
+
+  .students-table th,
+  .students-table td {
+    white-space: nowrap;
+    font-size: 13px;
+  }
+
+  .score-bar {
+    width: 100px;
+  }
+}
+
+/* ---------- MOBILE (≤768px) ---------- */
+@media (max-width: 768px) {
+
+  .students-page {
+    padding: 14px;
+  }
+
+  .page-title {
+    font-size: 20px;
+  }
+
+  .page-subtitle {
+    font-size: 13px;
+  }
+
+  /* Stack search & filter */
+  .search-filter-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .search-input,
+  .filter-dropdown {
+    width: 100%;
+  }
+
+  .table-wrapper {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .students-table {
+    min-width: 800px;
+  }
+
+  .students-table th,
+  .students-table td {
+    font-size: 12.5px;
+    padding: 10px 12px;
+  }
+
+  .score-bar {
+    width: 90px;
+  }
+
+  .download-btn,
+  .delete-btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}
+
+/* ---------- SMALL MOBILE (≤480px) ---------- */
+@media (max-width: 480px) {
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .page-subtitle {
+    font-size: 12px;
+  }
+
+  .table-wrapper {
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .students-table {
+    min-width: 720px;
+  }
+
+  .students-table th,
+  .students-table td {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .score-bar {
+    width: 80px;
+  }
+
+  .status-pill {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .download-btn,
+  .delete-btn {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,73 @@
+/* Navbar Styling */
+.navbar {
+    width: 95%;
+    /* height: fit-content; */
+    padding: 15px 40px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+  }
+  
+  .navbar div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #444;
+    transition: 0.3s ease;
+  }
+  
+  .navbar a:hover {
+    color: #007bff;
+  }
+  
+  .navbar button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #ff4d4d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .navbar button:hover {
+    background: #e60000;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .navbar {
+      padding: 12px 20px;
+    }
+  
+    .navbar h2 {
+      font-size: 20px;
+    }
+  
+    .navbar div {
+      gap: 12px;
+    }
+  
+    .navbar a, .navbar button {
+      font-size: 15px;
+    }
+  }
+  

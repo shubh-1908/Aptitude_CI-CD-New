@@ -1,0 +1,62 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  /* Dashboard Main Layout */
+  .dashboard-container {
+    display: flex;
+    height: 100vh;
+    background: #f5f6fa;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 260px;
+    background: #111827;
+    padding: 25px 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  /* Sidebar Links */
+  .sidebar a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+    font-size: 16px;
+    display: block;
+  }
+  
+  .sidebar a:hover {
+    background: #1f2937;
+    color: white;
+    padding-left: 20px;
+  }
+  
+  /* Active Link (optional class) */
+  .sidebar a.active {
+    background: #374151;
+    color: #fff;
+  }
+  
+  /* Right side Content */
+  .content-area {
+    flex: 1;
+    padding: 25px;
+  }
+  

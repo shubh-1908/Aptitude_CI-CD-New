@@ -1,0 +1,37 @@
+.warnings-container {
+  padding: 20px;
+}
+
+.warning-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.warning-table th {
+  background: #ffdbdb;
+  padding: 10px;
+}
+
+.warning-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.force-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.clear-btn {
+  background: #444;
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}

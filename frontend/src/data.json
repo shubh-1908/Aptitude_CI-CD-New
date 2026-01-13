@@ -1,0 +1,20 @@
+{
+    "questions": [
+      {
+        "question": "Which language is used for styling web pages?",
+        "options": ["HTML", "JQuery", "CSS", "XML"],
+        "answer": "CSS"
+      },
+      {
+        "question": "Which is not a JavaScript Framework?",
+        "options": ["Python Script", "JQuery", "Django", "NodeJS"],
+        "answer": "Django"
+      },
+      {
+        "question": "Which is used for Connect To Database?",
+        "options": ["PHP", "HTML", "JS", "All"],
+        "answer": "PHP"
+      }
+    ]
+  }
+  
