@@ -116,7 +116,7 @@ export default function HomePage() {
           </p>
 
           <div className="button-row">
-            <button className="start-btn" onClick={() => navigate("/login")}>
+            <button className="start-btn" onClick={() => navigate("/register")}>
               Start Exam
             </button>
 
